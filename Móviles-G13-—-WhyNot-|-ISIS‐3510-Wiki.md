@@ -2,7 +2,7 @@ Welcome to the wiki for **Team 13**, ISIS-3510: Construcción de Aplicaciones M�
  
 This wiki contains all relevant information regarding Microsprints (MS), Sprints (S), and project documentation for our app, **WhyNot** — a wishlist and smart shopping app that helps users save, organize, and track products they want to buy in one place, instead of scattering them across screenshots, tabs, and notes.
  
-🔗 **Interactive prototype:** https://why-not-wish-shop.lovable.app
+**Interactive prototype:** https://why-not-wish-shop.lovable.app
  
 ---
  
