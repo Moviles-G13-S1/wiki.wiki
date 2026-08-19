@@ -45,7 +45,7 @@ Every MS page documents the artifacts developed that week (interviews, empathy m
  
 ## Useful Links
  
-- [Team repository](https://github.com/Moviles-G13-S1)
+- [Team Organization](https://github.com/Moviles-G13-S1)
 - [Prototype — WhyNot](https://why-not-wish-shop.lovable.app)
 ---
 *Last updated: August 19, 2026*
