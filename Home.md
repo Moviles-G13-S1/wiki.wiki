@@ -26,7 +26,7 @@ This wiki contains all relevant information regarding Microsprints (MS), Sprints
 | Page | Status |
 |---|---|
 | [S1 ‐ MS2 – Design Thinking Process Practice](https://github.com/Moviles-G13-S1/wiki/wiki/S1-%E2%80%90-MS2-%E2%80%93-Design-Thinking-Process-Practice) | Published |
-| S1 ‐ MS3 – Defining a Solution | Due Aug 22nd, 5:00 AM |
+| [S1 ‐ MS3 – Defining a Solution](https://github.com/Moviles-G13-S1/wiki/wiki/S1-‐-MS3-–-Defining-a-Solution) | Published |
 | S1 ‐ MS4 – Integrating Analytics | Due Aug 29th, 5:00 AM |
  
 ---
