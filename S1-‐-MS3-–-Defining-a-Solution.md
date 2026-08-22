@@ -142,7 +142,7 @@ Votes: \
 | Campus parking availability | 3 | 3.8 | Money pit | Depends on sensor or institutional data the team does not have access to; without it the app relies on unverifiable user reports. |
 | Grade calculator | 2 | 1.5 | Fill-in | Cheap to build, but no interview evidence, several existing alternatives, and almost no space for smart features. |
 
-<img width="1582" height="1082" alt="image" src="https://github.com/user-attachments/assets/8676b159-229c-49f3-b339-1538f5e4ad69" />
+<img width="860" height="500" alt="image" src="https://github.com/user-attachments/assets/8676b159-229c-49f3-b339-1538f5e4ad69" />
 
 
 ### 2.3 Idea selected for the semester
@@ -196,7 +196,7 @@ The main risk identified during convergence is **adoption**: Emilio explicitly d
 ### Empathy Map 4 — *Carlos* 
 **Persona Description:**
 Carlos is a 29-year-old practical online shopper who carefully researches electronics, household products, and gifts before buying. He compares prices, reviews, quality, shipping, and warranties across multiple stores, often saving products in tabs, bookmarks, or screenshots while waiting for a better deal. Although too many options can overwhelm him, he feels confident when he finds a durable, reliable product at a fair price.
-<img width="6347" height="4766" alt="Carlos - Empathy map_2026-08-21_12-57-53" src="https://github.com/user-attachments/assets/33cb65b6-b9a0-42f2-996c-ead8d37ee174" />
+<img width="818" height="742" alt="Carlos - Empathy map_2026-08-21_12-57-53" src="https://github.com/user-attachments/assets/33cb65b6-b9a0-42f2-996c-ead8d37ee174" />
 
 
 ### Empathy Map 5 — *_Andrea_*
