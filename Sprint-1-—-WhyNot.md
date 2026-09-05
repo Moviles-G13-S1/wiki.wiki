@@ -165,7 +165,7 @@ Andrea is a 29-year-old administrator and frequent online shopper who enjoys fin
 
 ## 8. VD Map
 
-<img width="3152" height="1268" alt="upadartedvdmap jpg" src="https://github.com/user-attachments/assets/59925d69-898e-4352-a4e5-93a63c647212" />
+<img width="1500" height="668" alt="upadartedvdmap jpg" src="https://github.com/user-attachments/assets/59925d69-898e-4352-a4e5-93a63c647212" />
 
 ---
 
