@@ -114,7 +114,7 @@ Both tie back to the MS4 problem/solution: products get scattered with no way to
 
 **Persona description:** Emilio, 23 years old. Student at Universidad de los Andes. Mainly shops online for books and clothes. Browses online stores/social media about once a week. Uses an Amazon wishlist only for books, nothing for clothes. Compares products mainly by price. Prefers to keep his wants and lists private. Gets easily overwhelmed by too much information.
 
-<img width="662" height="707" alt="image" src="https://github.com/user-attachments/assets/10590a76-7e8d-4bdd-a364-982e3681c074" />
+<img width="470" height="504" alt="image" src="https://github.com/user-attachments/assets/10590a76-7e8d-4bdd-a364-982e3681c074" />
 
 **Evidence:** [Full interview transcript](https://github.com/Moviles-G13-S1/wiki/blob/main/sprint_1/MS2/evidence/interview-1/transcript.md)
 
@@ -127,18 +127,20 @@ Both tie back to the MS4 problem/solution: products get scattered with no way to
 ### Empathy Map 3 — *Violeta*
 **Persona Description:** Violeta, 25 years old. Has a full-time job and enjoys fashion and shopping. Frequently browses online stores and social media to discover new products. Often finds things she likes but does not buy them immediately. Saves products across screenshots, shopping carts, open tabs, and social media. Likes comparing different options and prices before making a purchase. Wants to find good deals and make smarter purchasing decisions.
 
-<img width="588" height="715" alt="image" src="https://github.com/user-attachments/assets/7866cf7b-40c0-4271-a5b6-bc9b312666b5" />
+<img width="470" height="504" alt="image" src="https://github.com/user-attachments/assets/7866cf7b-40c0-4271-a5b6-bc9b312666b5" />
 
 
 ### Empathy Map 4 — *Carlos* 
 **Persona Description:**
 Carlos is a 29-year-old practical online shopper who carefully researches electronics, household products, and gifts before buying. He compares prices, reviews, quality, shipping, and warranties across multiple stores, often saving products in tabs, bookmarks, or screenshots while waiting for a better deal. Although too many options can overwhelm him, he feels confident when he finds a durable, reliable product at a fair price.
-<img width="6347" height="4766" alt="Carlos - Empathy map_2026-08-21_12-57-53" src="https://github.com/user-attachments/assets/33cb65b6-b9a0-42f2-996c-ead8d37ee174" />
+
+<img width="570" height="504" alt="Carlos - Empathy map_2026-08-21_12-57-53" src="https://github.com/user-attachments/assets/33cb65b6-b9a0-42f2-996c-ead8d37ee174" />
 
 
 ### Empathy Map 5 — *_Andrea_*
 Andrea is a 29-year-old administrator and frequent online shopper who enjoys finding good deals and discovering new products that match her interests. She mainly shops online, often compares prices across different stores, and likes being notified about discounts before they disappear. Because she travels frequently and does not want to constantly check multiple websites or apps, she values simple, personalized alerts that bring relevant offers and new products directly to her. She enjoys the feeling of saving money, but feels frustrated when she misses a deal or finds out about it too late.
-<img width="929" height="1128" alt="image" src="https://github.com/user-attachments/assets/4242fab2-4cb4-47df-a563-bea7ecff07ee" />
+
+<img width="470" height="504" alt="image" src="https://github.com/user-attachments/assets/4242fab2-4cb4-47df-a563-bea7ecff07ee" />
 
 ---
 
