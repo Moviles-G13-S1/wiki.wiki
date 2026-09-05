@@ -50,7 +50,7 @@ Members: Juliana Duran 202220671, Santiago Casasbuenas 202214932, Martin Riveira
 
 > Submit the Context Canvas for the proposed solution. Use the template provided by the course (Chapter 3 of the book).
 
-<img width="1920" height="1080" alt="context_canvas pptx (1)" src="https://github.com/user-attachments/assets/639bed2e-9c33-442f-b3da-001e52b83e63" />
+<img width="1520" height="650" alt="context_canvas pptx (1)" src="https://github.com/user-attachments/assets/639bed2e-9c33-442f-b3da-001e52b83e63" />
 
 ---
 
@@ -74,7 +74,7 @@ Members: Juliana Duran 202220671, Santiago Casasbuenas 202214932, Martin Riveira
 ## 6. VD Map
 
 > Provide a VD Map that displays all 10 business questions defined above. The data sources used must be obtainable through the designed solution or must be publicly available.
-<img width="2785" height="1436" alt="foto" src="https://github.com/user-attachments/assets/049a0591-754d-4365-990e-ea989cd315ed" />
+<img width="2000" height="700" alt="foto" src="https://github.com/user-attachments/assets/049a0591-754d-4365-990e-ea989cd315ed" />
 
 
 
